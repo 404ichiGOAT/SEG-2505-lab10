@@ -1,0 +1,9 @@
+Index: README.md
+===================================================================
+diff --git a/README.md b/README.md
+deleted file mode 100644
+--- a/README.md	(revision 20fc61b2f7ce6f8e32258679cdeb0bac5bcd6000)
++++ /dev/null	(revision 20fc61b2f7ce6f8e32258679cdeb0bac5bcd6000)
+@@ -1,1 +0,0 @@
+-# SEG-2505-lab10
+\ No newline at end of file
